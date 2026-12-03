@@ -5,6 +5,26 @@ SENTINEL is a visual workflow automation application that combines machine learn
 
 The project explores how lightweight machine learning models can be integrated into full-stack applications to support incident management and automate repetitive decisions.
 
+
+## Application Preview
+
+### Visual Workflow Editor
+
+![Workflow Editor](screenshots/workflow-editor.png)
+
+### Security Incident Classification
+
+Security incident classified as HIGH priority and routed to the security response playbook.
+
+![Security Execution](screenshots/security-execution.png)
+
+### Network Incident Classification
+
+Network interruption classified as MEDIUM priority and routed to the operations playbook.
+
+![Network Execution](screenshots/network-execution.png)
+
+
 ## Features
 
 - Interactive drag-and-drop workflow editor
